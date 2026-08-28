@@ -1,0 +1,51 @@
+ID_Transaksi,Tanggal,Kode_Produk,Cabang,Jumlah_Beli,Harga_Satuan,Nama_Pelanggan
+TRX-001,01/01/2024,P-001,Jakarta,2,150000,Budi Santoso
+TRX-002,01/01/2024,P-002,Bandung,1,250000,Siti Aminah
+TRX-003,02/01/2024,P-001,Jakarta,5,150000,Budi Santoso
+TRX-004,02/01/2024,P-003,Surabaya,1,500000,Andi Wijaya
+TRX-005,03/01/2024,P-002,Jakarta,2,250000,Citra Lestari
+TRX-006,03/01/2024,P-002,Jakarta,2,250000,Citra Lestari
+TRX-007,04/01/2024,P-004,Medan,3,,Dewi Sartika
+TRX-008,04/01/2024,P-001,Bandung,1,150000,Eko Prasetyo
+TRX-009,05/01/2024,P-005,Surabaya,1000,25000,Fajar Nugraha
+TRX-010,05/01/2024,P-003,Jakarta,1,500000,Gita Gutawa
+TRX-011,06/01/2024,P-001,Medan,2,150000,N/A
+TRX-012,06/01/2024,P-002,Jakarta,1,250000,Indah Permata
+TRX-013,07/01/2024,P-004,Surabaya,5,120000,Joko Anwar
+TRX-014,08/01/2024,P-003,Bandung,1,,Kiki Amalia
+TRX-015,09/01/2024,P-005,Medan,20,10000,Lina Marlina
+TRX-016,10/01/2024,P-001,Jakarta,3,150000,Maman Suherman
+TRX-017,10/01/2024,P-001,Jakarta,3,150000,Maman Suherman
+TRX-018,11/01/2024,P-002,Surabaya,2,250000,Nina Tamam
+TRX-019,12/01/2024,P-003,Jakarta,1,500000,Oki Setiana
+TRX-020,13/01/2024,P-004,Banndung,4,120000,Putri Titian
+TRX-021,14/01/2024,P-001,Medan,1,150000,Qory Sandioriva
+TRX-022,15/01/2024,P-005,jakarta,15,10000,Rina Nose
+TRX-023,16/01/2024,P-002,Surabaya,1,250000,Sule
+TRX-024,17/01/2024,P-003,Bandung,2,500000,Tukul Arwana
+TRX-025,18/01/2024,P-001,Jakarta,5,150000,Uya Kuya
+TRX-026,19/01/2024,P-004,Medan,2,120000,Vicky Prasetyo
+TRX-027,20/01/2024,P-002,Jakarta,1,250000,Wendi Cagur
+TRX-028,21/01/2024,P-005,Surabaya,25,,Xavier
+TRX-029,22/01/2024,P-003, Bandung,1,500000,Yuni Shara
+TRX-030,23/01/2024,P-001,Jakarta,2,150000,Zaskia Gotik
+TRX-031,24/01/2024,P-002,Medan,3,250000,Ahmad Dhani
+TRX-032,25/01/2024,P-004,Jakarta  ,1,120000,Bunga Citra
+TRX-033,26/01/2024,P-001,Surabaya,4,150000,Cakra Khan
+TRX-034,27/01/2024,P-005,Bandung,30,10000,Didi Kempot
+TRX-035,28/01/2024,P-003,Jakarta,1,500000,Ebit G Ade
+TRX-035,29/01/2024,P-002,  Medan,2,250000,Opick
+TRX-036,30/01IK4,P-001,Jakarta,6,150000,Gita Gutawa
+TRX-038,31/01/2024,P-004,Surabaya,2,120000,Haji Bolot
+TRX-039,01/02/2024,P-005,Bandung,10,10000,Iwan Fals
+TRX-040,02/02/2024,P-003,Jakarta,1,500000,Judika
+TRX-041,03/02/2024,P-002,medan,1,250000,Krisdayanti
+TRX-042,04/02/2024,P-001,Jakarta,3,150000,Lesti Kejora
+TRX-043,05/02/2024,P-004,Surabaya,5,120000,Melly Goeslaw
+TRX-044,06/02/2024,P-005,Bandung,20,,Nike Ardilla
+TRX-045,07/02/2024,P-003,Jakarta,2,500000,N/A
+TRX-046,08/02/2024,P-002,Medan,2,250000,Pasha Ungu
+TRX-047,09/02/2024,P-001,Jakarta,4,150000,N/A
+TRX-048,10/02/2024,P-004,Surabaya,1,120000,Rhoma Irama
+TRX-049,11/02/2024,P-005,Bandung,15,10000,Slank
+TRX-050,12/02/2024,P-003,Jakarta,1,500000,Tulus
